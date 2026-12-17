@@ -70,6 +70,45 @@ html,body,button,.stage,.slide-nav{touch-action:manipulation!important}body{back
   height: auto !important;
   max-height: min(24vh, 170px) !important;
 }
+/* Slide 5: matching photos, closer to the heading */
+#slides > .slide-getaways { justify-content: center !important; }
+#slides > .slide-getaways > .big,
+#slides > .slide-getaways > .heading,
+#slides > .slide-getaways > .body,
+#slides > .slide-getaways .photo {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  height: auto !important;
+}
+#slides > .slide-getaways > .heading,
+#slides > .slide-getaways > .body { width: 100% !important; text-align: center !important; }
+#slides > .slide-getaways > .photo-gallery {
+  flex-wrap: nowrap !important;
+  gap: 3% !important;
+  margin: 14px 0 16px !important;   /* 14px = space under "little getaways" */
+}
+#slides > .slide-getaways .photo {
+  flex: 0 0 45% !important;         /* size of each photo */
+  width: 45% !important;
+  margin: 0 !important;
+}
+#slides > .slide-getaways .photo img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 5;
+  object-fit: cover !important;
+}
+#slides > .slide-getaways > .body { margin: 0 !important; }
+#slides > .slide-getaways > .body + .heading { margin: 16px 0 0 !important; }
+/* Slide 5: keep the title on one line and fit short screens */
+#slides > .slide-getaways { padding-top: 4% !important; padding-bottom: 4% !important; }
+#slides > .slide-getaways > .big { font-size: min(83px, 12vw, 8.5svh) !important; }
+#slides > .slide-getaways > .getaways-title {
+  font-size: min(40px, 6.8vw, 4svh) !important;
+  white-space: nowrap !important;
+}
 </style>
 
 
